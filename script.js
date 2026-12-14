@@ -1,6 +1,13 @@
 // Kokaya — project slider
 {
+  const esc = t => String(t).replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
+  document.querySelector('.hero').style.backgroundImage = `url("assets/work/${HERO}")`;
   const slider = document.querySelector('.slider');
+  slider.innerHTML = WORK.map(w => `
+    <figure class="slide">
+      <img src="assets/work/${esc(w.image)}" alt="${esc(w.title)}" loading="lazy">
+      <figcaption><span>${esc(w.title)}</span><span>${esc(w.category)}</span></figcaption>
+    </figure>`).join('');
   const slides = [...slider.children];
   const current = () => {
     const x = slider.scrollLeft;

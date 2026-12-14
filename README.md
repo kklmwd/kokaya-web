@@ -19,16 +19,17 @@ python3 -m http.server 8000
 | --- | --- |
 | `index.html` | All page content: hero, project slider, contact |
 | `styles.css` | All styling. Colours and fonts are CSS variables at the top |
-| `script.js` | Project slider arrows and keyboard control |
+| `work.js` | **The image list: hero image and slider projects** |
+| `script.js` | Builds the slider from `work.js`; arrows and keyboard control |
 | `assets/` | Favicon (put your own images here too) |
 
-## Swapping in your own art
+## Changing the images (no coding needed)
 
-Images are from Koko's ArtStation, resized to 1600px (hero 1920px).
+All images live in `assets/work/` and are listed in **`work.js`**. You can do this right on github.com:
 
-1. Put renders in `assets/work/` (about 1600px wide).
-2. In `index.html`, each project is a `<figure class="slide">`. Change its `src`, `alt` and the two caption spans (title and category). Add or remove figures freely.
-3. The hero image is the `background-image` on the `.hero` section.
+1. Open the `assets/work` folder → **Add file → Upload files** → drop your images → **Commit changes**.
+2. Open `work.js` → click the ✏️ pencil → change `HERO` or add/edit/remove a line in `WORK` (file name, title, category) → **Commit changes**.
+3. Order in `WORK` is the order in the slider. Images around 1600px wide (hero 1920px) load fast.
 
 ## Before launch
 
