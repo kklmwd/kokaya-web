@@ -24,9 +24,9 @@ python3 -m http.server 8000
 
 ## Swapping in your own art
 
-All images are placeholders from [picsum.photos](https://picsum.photos).
+Images are from Koko's ArtStation, resized to 1600px (hero 1920px).
 
-1. Put your renders in `assets/work/` (e.g. `assets/work/drydock.jpg`, about 1600×1000).
+1. Put renders in `assets/work/` (about 1600px wide).
 2. In `index.html`, each project is a `<figure class="slide">`. Change its `src`, `alt` and the two caption spans (title and category). Add or remove figures freely.
 3. The hero image is the `background-image` on the `.hero` section.
 
