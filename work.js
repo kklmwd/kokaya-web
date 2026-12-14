@@ -5,7 +5,7 @@
 //  Order here = order in the slider. Add or delete lines freely.
 // ============================================================
 
-const HERO = "hero.jpg";
+const HERO = "blowtorch.jpg";
 
 const WORK = [
   { image: "venturace.jpg",  title: "Venturace V246551",     category: "Hard surface" },
