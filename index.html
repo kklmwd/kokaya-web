@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kokaya — Hard Surface &amp; Environment Art Studio</title>
+  <meta name="description" content="Kokaya is a bespoke art outsourcing studio for hard surface and environment world building. Commissions, freelance and long-term production support.">
+  <meta property="og:title" content="Kokaya — Hard Surface &amp; Environment Art Studio">
+  <meta property="og:description" content="Bespoke hard surface and environment art for games, film and visual development.">
+  <meta property="og:image" content="https://picsum.photos/seed/kokaya-hero/1200/630">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="top">
+    <div class="nav__inner">
+      <a href="#top" class="logo" aria-label="Kokaya home">KOKAYA<span class="logo__dot">.</span></a>
+      <nav class="nav__links" aria-label="Main">
+        <a href="#work">Work</a>
+        <a href="#services">Services</a>
+        <a href="#process">Process</a>
+        <a href="#about">Studio</a>
+      </nav>
+      <a href="#contact" class="btn btn--small">Start a project</a>
+      <button class="nav__toggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============ HERO ============ -->
+    <!-- Swap the image URL in styles.css (.hero__bg) or set an inline style here -->
+    <section class="hero">
+      <div class="hero__bg" style="background-image:url('https://picsum.photos/seed/kokaya-hero/2400/1400')" role="img" aria-label="Environment concept art"></div>
+      <div class="hero__shade"></div>
+      <div class="hero__content container">
+        <p class="eyebrow reveal">Art outsourcing studio · Est. 2026</p>
+        <h1 class="hero__title reveal">Hard surface &amp;<br>environments,<br><em>built to world-scale.</em></h1>
+        <p class="hero__lead reveal">Kokaya is a bespoke art studio crafting vehicles, props, architecture and entire worlds for games, film and visual development teams.</p>
+        <div class="hero__cta reveal">
+          <a href="#work" class="btn">View work</a>
+          <a href="#contact" class="link-arrow">Commission us <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+      <div class="hero__meta container">
+        <span>Currently booking — Q1 2027</span>
+        <span class="hero__scroll" aria-hidden="true">Scroll</span>
+      </div>
+    </section>
+
+    <!-- ============ WORK ============ -->
+    <section class="section" id="work">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <p class="eyebrow">01 — Selected work</p>
+            <h2 class="section__title">Worlds, machines<br>and the spaces between.</h2>
+          </div>
+          <div class="filters" role="tablist" aria-label="Filter work">
+            <button class="filter is-active" data-filter="all">All</button>
+            <button class="filter" data-filter="hard-surface">Hard surface</button>
+            <button class="filter" data-filter="environment">Environment</button>
+            <button class="filter" data-filter="concept">Concept</button>
+          </div>
+        </div>
+
+        <!-- Each .work item: swap the img src + data-full with your own renders. data-cat drives the filter. -->
+        <div class="work-grid">
+          <figure class="work work--wide" data-cat="environment">
+            <img src="https://picsum.photos/seed/kokaya-01/1600/1000" data-full="https://picsum.photos/seed/kokaya-01/2400/1500" alt="Derelict orbital station interior" loading="lazy">
+            <figcaption><span class="work__title">Orbital Drydock</span><span class="work__tag">Environment · UE5</span></figcaption>
+          </figure>
+          <figure class="work work--tall" data-cat="hard-surface">
+            <img src="https://picsum.photos/seed/kokaya-02/900/1200" data-full="https://picsum.photos/seed/kokaya-02/1500/2000" alt="Armoured scout mech" loading="lazy">
+            <figcaption><span class="work__title">Scout Frame MK-II</span><span class="work__tag">Hard surface · Game-ready</span></figcaption>
+          </figure>
+          <figure class="work" data-cat="concept">
+            <img src="https://picsum.photos/seed/kokaya-03/1000/800" data-full="https://picsum.photos/seed/kokaya-03/2000/1600" alt="Coastal city concept" loading="lazy">
+            <figcaption><span class="work__title">Saltline City</span><span class="work__tag">Concept · Keyframe</span></figcaption>
+          </figure>
+          <figure class="work" data-cat="hard-surface">
+            <img src="https://picsum.photos/seed/kokaya-04/1000/800" data-full="https://picsum.photos/seed/kokaya-04/2000/1600" alt="Industrial cargo hauler" loading="lazy">
+            <figcaption><span class="work__title">Hauler 7</span><span class="work__tag">Hard surface · Vehicle</span></figcaption>
+          </figure>
+          <figure class="work work--tall" data-cat="environment">
+            <img src="https://picsum.photos/seed/kokaya-05/900/1200" data-full="https://picsum.photos/seed/kokaya-05/1500/2000" alt="Overgrown temple ruins" loading="lazy">
+            <figcaption><span class="work__title">The Quiet Ruins</span><span class="work__tag">Environment · Modular kit</span></figcaption>
+          </figure>
+          <figure class="work work--wide" data-cat="concept">
+            <img src="https://picsum.photos/seed/kokaya-06/1600/1000" data-full="https://picsum.photos/seed/kokaya-06/2400/1500" alt="Desert megastructure concept" loading="lazy">
+            <figcaption><span class="work__title">Dune Spire</span><span class="work__tag">Concept · World building</span></figcaption>
+          </figure>
+          <figure class="work" data-cat="hard-surface">
+            <img src="https://picsum.photos/seed/kokaya-07/1000/800" data-full="https://picsum.photos/seed/kokaya-07/2000/1600" alt="Sci-fi weapon prop" loading="lazy">
+            <figcaption><span class="work__title">Arc Rifle Set</span><span class="work__tag">Hard surface · Props</span></figcaption>
+          </figure>
+          <figure class="work" data-cat="environment">
+            <img src="https://picsum.photos/seed/kokaya-08/1000/800" data-full="https://picsum.photos/seed/kokaya-08/2000/1600" alt="Rainy neon alley" loading="lazy">
+            <figcaption><span class="work__title">Low District</span><span class="work__tag">Environment · Lighting</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SERVICES ============ -->
+    <section class="section section--alt" id="services">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <p class="eyebrow">02 — Services</p>
+            <h2 class="section__title">What we make.</h2>
+          </div>
+          <p class="section__intro">From a single hero asset to a full environment pipeline, we slot into your team as a dedicated extension of your art department.</p>
+        </div>
+
+        <div class="services">
+          <article class="service">
+            <span class="service__num">01</span>
+            <h3>Hard surface modelling</h3>
+            <p>Vehicles, mechs, weapons, props and architecture. High-poly to game-ready with clean topology, UVs and PBR texturing.</p>
+            <ul><li>Hero &amp; background assets</li><li>Bake-ready high/low pairs</li><li>Trim sheets &amp; materials</li></ul>
+          </article>
+          <article class="service">
+            <span class="service__num">02</span>
+            <h3>Environment art</h3>
+            <p>Playable spaces and cinematic sets, from blockout and modular kits to final set dressing and lighting in-engine.</p>
+            <ul><li>Modular kits</li><li>Level art &amp; set dressing</li><li>Unreal Engine / Unity</li></ul>
+          </article>
+          <article class="service">
+            <span class="service__num">03</span>
+            <h3>World building &amp; concept</h3>
+            <p>Visual development that defines how a world looks, feels and functions — shape language, keyframes and design sheets.</p>
+            <ul><li>Keyframe illustrations</li><li>Design &amp; callout sheets</li><li>Art bibles</li></ul>
+          </article>
+          <article class="service">
+            <span class="service__num">04</span>
+            <h3>Outsourcing &amp; co-dev</h3>
+            <p>Flexible production capacity for studios — fixed-scope packages, retainers or embedded artists on your pipeline.</p>
+            <ul><li>Fixed bids or day rates</li><li>Your naming &amp; tech specs</li><li>Weekly review cadence</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROCESS ============ -->
+    <section class="section" id="process">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <p class="eyebrow">03 — Process</p>
+            <h2 class="section__title">Simple, transparent,<br>on schedule.</h2>
+          </div>
+        </div>
+        <ol class="process">
+          <li><span>01</span><h3>Brief</h3><p>Share references, specs and timelines. We reply within 48 hours with questions and a scope.</p></li>
+          <li><span>02</span><h3>Quote</h3><p>A clear fixed bid or day-rate estimate, milestones and revision rounds — no surprises.</p></li>
+          <li><span>03</span><h3>Production</h3><p>Blockout, WIP reviews and iteration with regular check-ins in your tools of choice.</p></li>
+          <li><span>04</span><h3>Delivery</h3><p>Final, engine-ready files to your spec, with source files and handover notes.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section section--alt" id="about">
+      <div class="container about">
+        <div class="about__media">
+          <img src="https://picsum.photos/seed/kokaya-studio/1000/1250" alt="Kokaya studio workspace" loading="lazy">
+        </div>
+        <div class="about__text">
+          <p class="eyebrow">04 — Studio</p>
+          <h2 class="section__title">Small studio.<br>Large worlds.</h2>
+          <p>Kokaya is an independent art studio focused on hard surface and environment world building. We partner with game studios, film productions and indie teams who need assets that are as believable as they are beautiful.</p>
+          <p>Every project is handled with a bespoke approach: tight communication, careful craft and a respect for your pipeline and deadlines.</p>
+          <dl class="stats">
+            <div><dt>10+</dt><dd>Years of craft</dd></div>
+            <div><dt>200+</dt><dd>Assets delivered</dd></div>
+            <div><dt>48h</dt><dd>Brief response</dd></div>
+          </dl>
+          <p class="tools"><span>Blender</span><span>Maya</span><span>ZBrush</span><span>Substance</span><span>Unreal Engine 5</span><span>Photoshop</span></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section contact" id="contact">
+      <div class="container contact__inner">
+        <div>
+          <p class="eyebrow">05 — Contact</p>
+          <h2 class="contact__title">Have a world<br>to build?</h2>
+          <p class="section__intro">Tell us about your project — commissions, freelance briefs and studio outsourcing are all welcome.</p>
+          <!-- Replace with your real email -->
+          <a class="contact__email" href="mailto:hello@kokaya.studio">hello@kokaya.studio</a>
+          <ul class="socials">
+            <li><a href="#" aria-label="ArtStation">ArtStation</a></li>
+            <li><a href="#" aria-label="Instagram">Instagram</a></li>
+            <li><a href="#" aria-label="LinkedIn">LinkedIn</a></li>
+          </ul>
+        </div>
+        <!-- No backend: the form opens the visitor's email app. See README to use Formspree/Netlify Forms instead. -->
+        <form class="form" id="contact-form" data-email="hello@kokaya.studio">
+          <div class="form__row">
+            <label>Name<input type="text" name="name" required autocomplete="name"></label>
+            <label>Email<input type="email" name="email" required autocomplete="email"></label>
+          </div>
+          <div class="form__row">
+            <label>Project type
+              <select name="type">
+                <option>Hard surface</option>
+                <option>Environment</option>
+                <option>Concept / world building</option>
+                <option>Outsourcing / co-dev</option>
+                <option>Other</option>
+              </select>
+            </label>
+            <label>Budget
+              <select name="budget">
+                <option>Not sure yet</option>
+                <option>&lt; $2k</option>
+                <option>$2k – $10k</option>
+                <option>$10k – $50k</option>
+                <option>$50k+</option>
+              </select>
+            </label>
+          </div>
+          <label>Project details<textarea name="message" rows="5" required placeholder="Scope, timeline, references…"></textarea></label>
+          <button type="submit" class="btn btn--full">Send enquiry</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span class="logo">KOKAYA<span class="logo__dot">.</span></span>
+      <span>© <span id="year">2026</span> Kokaya Studio. All rights reserved.</span>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox__close" aria-label="Close">×</button>
+    <img alt="">
+    <p class="lightbox__cap"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
